@@ -1,0 +1,61 @@
+/* Footer.css - Crocs Fashion Hub Style */
+footer {
+  background: linear-gradient(135deg,#0D47A1, #1976D2, #2196F3); /* trendy pink gradient */
+  color: #222;
+  padding: 2rem 1rem;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+  margin-top: auto;
+}
+
+footer .footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+footer .brand-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ff2e63; /* highlight brand color */
+  letter-spacing: 1px;
+}
+
+footer .footer-links {
+  margin: 1rem 0;
+}
+
+footer .footer-links a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+footer .footer-links a:hover {
+  color: #ff2e63;
+  text-decoration: underline;
+}
+
+footer .social-icons {
+  margin: 1rem 0;
+}
+
+footer .social-icons a {
+  margin: 0 10px;
+  font-size: 1.3rem;
+  color: #444;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .social-icons a:hover {
+  color: #ff2e63;
+  transform: scale(1.2);
+}
+
+footer .copyright {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
