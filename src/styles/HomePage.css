@@ -26,7 +26,7 @@
   position: relative;
   width: 100%;
   max-width: 500vw;
-  background: linear-gradient(135deg, #5edede, #b6b7ff);
+  background: linear-gradient(135deg, #3a6262, #6d6dba);
   overflow: hidden;
   font-family: 'Poppins', sans-serif;
   color: #a06e6e; /* readable text */
@@ -62,7 +62,7 @@
   transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.4s ease;
   transform-style: preserve-3d;
   perspective: 1000px;
-  background: #fff; /* white card */
+  background: #ffffff; /* white card */
   border-radius: 0.75rem;
 }
 

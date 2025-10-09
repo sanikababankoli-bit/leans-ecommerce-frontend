@@ -19,7 +19,7 @@
 }
 .product-form-title {
     font-weight: 700;
-    color: #333;
+    color: #581313;
     letter-spacing: 1px;
     font-size: 2rem;
 }
@@ -47,7 +47,7 @@
 }
 /* Submit Button Styling */
 .btn-add-product {
-    background-image: linear-gradient(45deg, #007BFF 0%, #0056B3 100%);
+    background-image: linear-gradient(45deg, #040a0f 0%, #0056B3 100%);
     border: none;
     border-radius: 0.5rem;
     font-weight: 600;

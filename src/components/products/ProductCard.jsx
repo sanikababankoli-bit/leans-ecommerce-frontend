@@ -171,7 +171,7 @@ const ProductCard = ({
                         onClick={() => handleAddToCart(product.id)}
                     >
                         {/* Unicode for a shopping cart icon. */}
-                        :shopping_trolley:
+                        
                         {/* Button text. */}
                         Add to Cart
                     </button>
